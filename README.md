@@ -1,7 +1,7 @@
 # Runsubs
 
-Repositori arsip semua garapan runsubs dari file pertama hingga seterusnya.
+Repositori arsip seluruh karya Runsubs yang telah dirilis.
 
 ##
 
-© 2026 RUNSUBS
+© 2026 Runsubs
