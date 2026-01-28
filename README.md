@@ -8,38 +8,45 @@ Repositori arsip seluruh karya Runsubs yang telah dirilis.
 
 ```
 runsubs/
-├── tv_show/
-│   ├── chokosaku
-│   ├── sokosaku
-│   ├── keyakake
-│   ├── miracle9
-│   ├── hinatazaka46_desu
-│   └── ...
-├── live_event/
-│   ├── backs_live
-│   ├── debut_countdown_live
-│   ├── mini_live_3rd_single
-│   ├── w_keyaki_fes_2021
-│   └── ...
+├── aeon_mc/
+│   ├── habu_game
+│   └── yuuka_ga_yuukara
+├── atarashii_kagi/
+├── azato_yt/
+├── azatokute/
+├── backs_live/
+├── blog_runsubs/
+├── chokosaku/
+├── cm_3ki/
+├── cm_album/
+├── cm_audition/
+├── cream_nantara/
+├── daisuki_sakurazaka/
+├── docu_4ki/
+├── haagen_dazs/
+├── hinachoi/
+├── keyakake/
+├── marutto/
+├── mini_live/
+├── miracle9/
 ├── mv/
-│   ├── mv
-│   ├── mv_hinata
-│   └── mv_making
-├── cm/
-│   ├── album_cm
-│   ├── audition_cm
-│   └── cm_gen3
-├── vlog/
-│   └── vlog_gen4
-├── youtube/
-│   ├── azato_yt
-│   └── youtube_projects
-├── archive_misc/
-│   ├── clip
-│   ├── pv
-│   ├── post
-│   └── softsubs
-└── README.md
+├── mv_hinata/
+├── mv_making/
+├── onamae/
+├── picchike_paachike/
+├── sakamichi_no_onamae/
+├── sakum_dam_channel/
+├── sakura_banashi/
+├── sakura_meguri/
+├── showroom/
+├── sokosaku/
+├── sokosaku_fr/
+├── songs_of_tokyo_fes/
+├── the_gift/
+├── torioroshi_tokuban/
+├── ura_torechaimashita/
+├── vlog_4ki/
+└── youtube_projects/
 ```
 
 ## 🔗 Referensi
